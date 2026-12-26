@@ -5,7 +5,7 @@ public abstract class vehicle {
       String ownername;
       String vno;
      public abstract String vtype();
-      vehicle(String ownername,String vno){
+     public vehicle(String ownername,String vno){
         this.ownername=ownername;
         this.vno=vno;
       }

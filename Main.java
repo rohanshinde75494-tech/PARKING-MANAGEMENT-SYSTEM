@@ -42,9 +42,9 @@ public class Main {
     //       System.out.println();
     //   }
                // ParkingSlot s1=new ParkingSlot(1);
-                //  vehicle v1=new Bike("rohan","101");
-               // vehicle v2=new Car("mohan","102");
-                // vehicle v3=new Truck("sham","103");
+                vehicle v1=new Bike("rohan","101");
+                vehicle v2=new Car("mohan","102");
+                 vehicle v3=new Truck("sham","103");
                 // v1.display();
                 //  v2.display();
                 // v3.display();
@@ -52,8 +52,15 @@ public class Main {
              //  s1.displayslot();
               //  s1.remove();
              //   s1.displayslot();
+         ParkingManager pm=new ParkingManager(5);
 
-          
+         pm.parkvehicle(v1);
+         pm.parkvehicle(v2);
+         pm.parkvehicle(v3);
+         pm.displayslot();
+         
+
+       
 
 
     }

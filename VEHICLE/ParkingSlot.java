@@ -14,10 +14,10 @@ public class ParkingSlot {
         return parkedvehicle == null;
     }
 
-    public void isempty(vehicle v){
+    public void Parkvehicle(vehicle v){
         if(isAvailable()){
             parkedvehicle=v;
-            System.out.println("The vehicle is parked");
+            //System.out.println("The vehicle is parked");
         }
         else{
             System.out.println("the space is already occupied");
