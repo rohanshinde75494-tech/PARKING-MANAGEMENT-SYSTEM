@@ -18,21 +18,10 @@ public abstract class vehicle {
     }
       public void display()
       {
-        System.out.println("OWNER name"+ownername);
+        System.out.println("OWNER name : "+ownername);
         System.out.println("Vehicle number : "+vno);
         System.out.println("Vehicle type : "+vtype());
       }
-
-
-}
-class bike extends vehicle{
-
-    
-    
-    String vtype()
-    {
-        System.out.println("bike");
     }
+      
 
-
-}
