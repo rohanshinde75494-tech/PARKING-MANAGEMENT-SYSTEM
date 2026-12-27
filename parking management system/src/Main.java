@@ -70,6 +70,9 @@ public class Main {
         pm.removevehicle(vn);
 
       }
+      if (n==4){
+         pm.parkedslots();
+      }
     }
       while(n!=6);
       {
