@@ -73,6 +73,12 @@ public class Main {
       if (n==4){
          pm.parkedslots();
       }
+      if(n==5){
+        System.out.print("Enter vehicle no to found : ");
+        String vn=sc.next();
+
+        pm.searchvehicle(vn);
+      }
     }
       while(n!=6);
       {

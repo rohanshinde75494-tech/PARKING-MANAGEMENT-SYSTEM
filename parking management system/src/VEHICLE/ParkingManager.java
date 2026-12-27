@@ -74,6 +74,23 @@ public class ParkingManager {
 
 
         }
+
+        public void searchvehicle(String vnumber){
+               boolean found=true;
+            for(int i=0;i<slots.length;i++)
+            {
+                if(slots[i].getparkedvehicle().getVehicleNumber()==vnumber){
+                    slots[i].getparkedvehicle().display();
+                        found=false;
+                    break;
+                }
+            }
+            if(found){
+                System.out.println("The vehicle is not found ");
+            }
+
+
+        }
                 
 
 
