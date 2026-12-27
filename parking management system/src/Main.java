@@ -63,13 +63,13 @@ public class Main {
                  if(v !=null)
              pm.parkvehicle(v);
       }
-      // if(n==2){
-      //         System.out.println("Enter vehicle Number : ");
-      //         String vn=sc.next();
-      //         if(vn==)
-      //   pm.removevehicle();
+      if(n==2){
+              System.out.println("Enter vehicle Number : ");
+              String vn=sc.next();
+              
+        pm.removevehicle(vn);
 
-      // }
+      }
     }
       while(n!=6);
       {
