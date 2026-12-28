@@ -79,7 +79,10 @@ public class ParkingManager {
                boolean found=true;
             for(int i=0;i<slots.length;i++)
             {
-                if(slots[i].getparkedvehicle().getVehicleNumber()==vnumber){
+                if(!slots[i].isAvailable()&&slots[i].getparkedvehicle().getVehicleNumber().equalsIgnoreCase(vnumber)){
+                   
+                  System.out.println("Vehicle found ");
+                  System.out.println("Parking Slot : "+slots[i].getslotid());
                     slots[i].getparkedvehicle().display();
                         found=false;
                     break;
