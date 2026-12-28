@@ -64,12 +64,18 @@ public class ParkingManager {
         }
         public void parkedslots(){
             System.out.println("PARKED SLOTS ARE ");
+            boolean found =false;
             for(int i=0;i<slots.length;i++){
                 if(!slots[i].isAvailable())
                 {
                     System.out.println("The slot id is : "+slots[i].getslotid());
                     slots[i].getparkedvehicle().display();
+                    found=true;
+                    
                 }
+            }
+            if(!found){
+                System.out.println("There are no parked slots");
             }
 
 
