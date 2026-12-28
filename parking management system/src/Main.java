@@ -64,7 +64,7 @@ public class Main {
              pm.parkvehicle(v);
       }
       if(n==2){
-              System.out.println("Enter vehicle Number : ");
+              System.out.print("Enter vehicle Number : ");
               String vn=sc.next();
               
         pm.removevehicle(vn);
