@@ -19,6 +19,8 @@ public class Main {
 
         
         do{
+          System.out.println("=====================================================");
+          System.out.println("=====================================================");
       
       System.out.print("Enter your choice : ");
          n=sc.nextInt();

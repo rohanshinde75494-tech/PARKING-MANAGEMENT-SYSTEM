@@ -35,19 +35,7 @@ public class ParkingSlot {
         }
     }
 
-    // public void displayslot()
-    // {
-    //     System.out.println("Slot ID : "+slotid);
-
-    //     if(isAvailable()){
-    //         System.out.println("Status available ");
-           
-    //     }
-    //     else{
-    //         System.out.println("slot is occupied !");
-    //          parkedvehicle.display();
-
-    //     }
+    
        
    // }
     public int getslotid(){

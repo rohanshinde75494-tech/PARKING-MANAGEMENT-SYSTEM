@@ -14,7 +14,7 @@ public class ParkingManager {
             slots[i]=new ParkingSlot(i+1);
         }
     }
-//            parkvehicle
+//       ------------>>PARK VEHICLE<-------------------------
              public void parkvehicle(vehicle v){
                 for(int i=0;i<slots.length;i++){
                 if(slots[i].isAvailable()){
@@ -29,7 +29,7 @@ public class ParkingManager {
                 System.out.println("There is no parking slot Available !");
              }
 
-
+//----------------->>VIEW SLOTS<<----------------------------------
       public void viweslot(){
             
        for(int i=0;i<slots.length;i++)
@@ -47,7 +47,7 @@ public class ParkingManager {
        }
 
       
-
+//--------------------------->>REMOVE VEHICLE<<------------------------------------------
        }
         public void removevehicle(String vno){
                    
@@ -60,7 +60,7 @@ public class ParkingManager {
             }
         }
 
-
+//-------------------->>PARKED SLOTS<<------------------------------
         }
         public void parkedslots(){
             System.out.println("PARKED SLOTS ARE ");
@@ -80,7 +80,7 @@ public class ParkingManager {
 
 
         }
-
+//--------------------------->>SEARCH VEHICLE<<------------------------------
         public void searchvehicle(String vnumber){
                boolean found=true;
             for(int i=0;i<slots.length;i++)
